@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Chat Widget</title>
+</head>
+
+<body>
+  <h1>Page with Auto Bot X Chat Widget</h1>
+  <p>The chat widget should load in the corner. Configure or open it via the widget UI.</p>
+
+<!-- Begin AutobotX Chat Widget -->
+<script type="text/javascript">
+  window.abxChat ||
+    (function (d, s, id) {
+      var w = (window.abxChat = function (c) {
+        w._.push(c);
+      });
+      w._ = [];
+      var e = d.createElement(s);
+      e.async = true;
+      e.id = id;
+      e.src = "https://agent-builder.autobotx.ai/widget/embed.js?key=cmmczfxkt018gph0720ux1yz1";
+      var t = d.getElementsByTagName(s)[0];
+      t.parentNode.insertBefore(e, t);
+    })(document, "script", "autobotx-chat-widget");
+</script>
+<!-- End AutobotX Chat Widget -->
+</body>
+
+</html>
